@@ -13,7 +13,7 @@ import com.qualcomm.robotcore.hardware.DcMotorSimple;
 // 3. Press the 'X' button to reset all encoder counts to zero.
 
 @TeleOp(name = "Encoder Test")
-public class EncoderTest extends OpMode {
+public class MotorTest extends OpMode {
 
     DcMotor FR;
     DcMotor FL;
